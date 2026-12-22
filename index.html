@@ -146,10 +146,61 @@ p{margin:.3em 0}
 .ft img{width:64px;height:64px;border-radius:14px;background:#fff;padding:3px}
 .ft img.nl{margin-inline-start:auto;border-radius:50%}
 .ft b{color:#fff;font-size:17px}.ft p{margin:0;font-size:14px}
+
+/* closing sections */
+.lead2{color:var(--mute);max-width:720px;margin-bottom:22px}
+.sec.dark .lead2{color:#bcd6d2}
+.ln{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,42%),1fr));gap:18px;margin-bottom:24px}
+.ln b{display:block;font-size:clamp(34px,3.8vw,46px);font-weight:900;line-height:1.25;color:var(--wine)}
+.ln div:not(:first-child) b{color:var(--ink)}
+.ln span{color:var(--mute);font-size:14.5px}
+.lbar{display:flex;align-items:stretch;min-height:48px;border-radius:14px;overflow:hidden;background:var(--line);margin-bottom:22px;font-size:14px;font-weight:700}
+.lbar i{display:flex;align-items:center;padding:0 14px;background:var(--ya);color:#fff;font-style:normal;white-space:nowrap}
+.lbar em{display:flex;align-items:center;padding:0 12px;font-style:normal;color:var(--ink);white-space:nowrap;overflow:hidden}
+@media(max-width:600px){.lbar{flex-direction:column}.lbar i{width:100%!important;min-height:44px;white-space:normal}.lbar em{min-height:40px}}
+.tg{display:flex;gap:14px;align-items:flex-start;background:var(--alt);border-radius:18px;padding:16px 18px}
+.tg .ic{flex:none;width:40px;height:40px;padding:8px;border-radius:50%;background:#2aabee;color:#fff}
+.tg p{margin:0}
+.sc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,44%),1fr));gap:12px;margin-bottom:28px}
+.sc div{background:var(--bg);border-radius:16px;padding:14px 16px}
+.sc b{display:block;font-size:32px;font-weight:900;line-height:1.3;color:var(--teal)}
+.sc span{font-weight:700;font-size:14.5px;display:block}.sc small{color:var(--mute);font-size:13px}
+.sc .nps{background:var(--deep);color:#e7f4f1}.sc .nps b{color:#99d8cc}.sc .nps small{color:#a9c9c4}
+.sd{display:grid;gap:14px}
+.sd article{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);border-radius:20px;overflow:hidden;background:var(--bg);border:1px solid var(--line)}
+.sd .q{padding:18px;background:var(--pink)}.sd .a{padding:18px}
+.sd span{font-size:13px;font-weight:900;color:var(--wine)}.sd .a span{color:var(--teal)}
+.sd .q p{font-weight:700;margin-top:4px}.sd .a p{margin-top:4px}
+@media(max-width:640px){.sd article{grid-template-columns:1fr}}
+.qs{padding:0;margin:0;list-style:none;counter-reset:q;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:10px}
+.qs li{counter-increment:q;position:relative;padding:14px 16px 14px 16px;padding-inline-start:56px;border:1px solid var(--line);border-radius:16px;font-weight:700;line-height:1.7}
+.qs li::before{content:counter(q,persian);position:absolute;inset-inline-start:14px;top:14px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:#12302f;font-weight:900}
+.qs li span{display:block;font-size:12.5px;color:var(--teal);font-weight:900}
+.cta2{margin-top:24px;display:flex;justify-content:flex-start}
+.btn.big{min-height:56px;padding:0 34px;font-size:18px;background:var(--wine)}
+.btn.off{background:var(--line);color:var(--mute);cursor:default}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:stretch}
+@media(max-width:760px){.pg{grid-template-columns:1fr}}
+.bills{display:grid;gap:10px;align-content:start}
+.bills div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.bills span{color:#bcd6d2}.bills b{font-size:24px;font-weight:900;color:#fff;white-space:nowrap}
+.bills .tot{background:#99d8cc;border-color:#99d8cc}.bills .tot span,.bills .tot b{color:#12302f}
+.card{border-radius:22px;padding:24px;background:linear-gradient(135deg,#23878a,#12302f);color:#fff;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.card .cl{color:#cfe9e4;margin:0;font-size:14px}
+.card .iban{font-size:clamp(19px,2.4vw,26px);font-weight:900;letter-spacing:.04em;margin:8px 0 6px;font-family:Yekan,monospace;text-align:left;overflow-wrap:anywhere}
+.card .own{margin:0 0 16px}
+.card button{min-height:48px;padding:0 22px;border-radius:99px;border:0;background:#fff;color:#12302f;font:900 15px Yekan,sans-serif;cursor:pointer}
+.card button:focus-visible{outline:3px solid #99d8cc;outline-offset:3px}
+.card .cpm{min-height:1.5em;margin:8px 0 0;color:#cfe9e4;font-size:14px}
+.thx{background:var(--mint);padding-block:clamp(48px,7vw,96px);text-align:center}
+.thx img{width:84px;height:84px;border-radius:18px;background:#fff;padding:4px;margin:0 auto 14px}
+.thx h2{font-size:clamp(34px,4.4vw,54px)}
+.thx p{max-width:680px;margin:6px auto;font-size:17.5px}
+.thx .sig{font-weight:900;margin-top:16px}
 </style></head><body>
 <header class="hd"><div class="in">
 <a class="brand" href="#top"><img src="logo.png" alt="نیلی"><span><b>مجموعه‌ی نیلی</b>گزارش آذر ۱۴۰۵</span></a>
-<nav class="nv"><a href="#reels">ریل‌ها</a><a href="#camps">کمپین‌ها</a><a href="#best">رکوردها</a><a href="#stories">استوری</a><a href="#deliv">تحویلی‌ها</a><a href="#plan">برنامه‌ی دی</a></nav>
+<nav class="nv"><a href="#reels">ریل‌ها</a><a href="#camps">کمپین‌ها</a><a href="#best">رکوردها</a><a href="#stories">استوری</a><a href="#deliv">تحویلی‌ها</a><a href="#plan">برنامه‌ی دی</a><a href="#leads">لیدها</a><a href="#voice">نظر شما</a><a href="#pay">پرداخت</a></nav>
 <a class="brand by" href="#foot"><span><b>آژانس بیست</b>تولید محتوا</span><img src="bist.png" alt="بیست"></a></div></header>
 
 <section id="top" class="hero"><div class="in">
@@ -248,6 +299,39 @@ p{margin:.3em 0}
 <div class="two"><div><h3 class="h3">حضور فالوئرها در طول روز</h3><div class="hours"><div class="hr"><span>۰ تا ۳</span><i style="width:23%"></i><b>۶۸۵</b></div><div class="hr"><span>۳ تا ۶</span><i style="width:30%"></i><b>۸۸۰</b></div><div class="hr"><span>۶ تا ۹</span><i style="width:61%"></i><b>۱٬۸۲۴</b></div><div class="hr"><span>۹ تا ۱۲</span><i style="width:85%"></i><b>۲٬۵۲۶</b></div><div class="hr"><span>۱۲ تا ۱۵</span><i style="width:89%"></i><b>۲٬۶۵۵</b></div><div class="hr"><span>۱۵ تا ۱۸</span><i style="width:91%"></i><b>۲٬۶۹۷</b></div><div class="hr pk"><span>۱۸ تا ۲۱</span><i style="width:100%"></i><b>۲٬۹۶۷</b></div><div class="hr"><span>۲۱ تا ۲۴</span><i style="width:81%"></i><b>۲٬۴۰۵</b></div></div><p class="cap">میانگین فالوئرهای آنلاین در هر بازه‌ی ساعت، همه‌ی روزهای هفته</p></div>
 <div class="need"><h3 class="h3">برای سنجش فروش در گزارش دی، از کلینیک لازم داریم</h3><ul><li>تعداد دایرکت‌ها و نوبت‌های ثبت‌شده از کمپین یلدا، و تعداد پاکت‌های دیوار انار</li><li>یک روز فیلمبرداری ثابت در هفته</li><li>تأیید قیمت‌ها و ظرفیت واقعی هر پیشنهاد، یک روز قبل از انتشار</li></ul></div></div></div></section>
 
+
+<section id="leads" class="sec"><div class="in"><p class="tag">لیدهای فروش</p><h2>۱۱۳ لید فروش در آذر</h2>
+<p class="lead2">از دایرکت‌های پیج، شماره‌ی تماس کسانی که برای مشاوره یا رزرو پیام دادن جمع شد.</p>
+<div class="ln">
+<div><b>۱۱۳</b><span>شماره‌ی تماس یکتا از دایرکت</span></div>
+<div><b>۳۸۳</b><span>گفت‌وگوی فعال در آذر</span></div>
+<div><b>۳۰٪</b><span>از گفت‌وگوها به شماره‌ی تماس رسید</span></div>
+<div><b>۶۱</b><span>نفر اسم کامل هم فرستادن</span></div></div>
+<div class="lbar"><i style="width:79%"><span>دو هفته‌ی کمپین یلدا — حدود ۸۹ لید</span></i><em>سه هفته‌ی اول — ۲۴</em></div>
+<div class="tg"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-1 .4-1 1.8.1 2.1l4.6 1.4 1.8 5.6c.3.9 1.4 1.1 2 .4l2.6-2.7 4.7 3.5c.8.6 1.9.1 2.1-.9l3-15.2c.2-1.1-.9-1.9-2-1.4ZM9.6 14.3l8.3-7.4-6.6 8.6-.3 3.2-1.4-4.4Z" fill="currentColor"/></svg><p><b>فایل ریز جزئیات لیدها در تلگرام ارسال شده.</b> شامل شماره، نام، خدمت مورد نظر و لینک مستقیم هر گفت‌وگو؛ فقط لیدهای آذرماه. برای حفظ حریم مراجعان، شماره‌ها در این صفحه نمیان.</p></div>
+</div></section>
+
+<section id="said" class="sec alt"><div class="in"><p class="tag">صدای شما</p><h2>آنچه ماه قبل گفتید و ما انجام دادیم</h2>
+<p class="lead2">نظرسنجی ماه اول همکاری (آبان) رو سه نفر از تیم نیلی پر کردن. این امتیازها رو گرفتیم:</p>
+<div class="sc"><div><b>۴٫۰</b><span>هماهنگی ایده‌ها با برند</span><small>از ۵</small></div><div><b>۵٫۰</b><span>فرایند ضبط</span><small>از ۵</small></div><div><b>۴٫۳</b><span>تدوین و کاور</span><small>از ۵</small></div><div><b>۴٫۰</b><span>تحویل به‌موقع</span><small>از ۵</small></div><div><b>۴٫۳</b><span>پاسخ‌گویی و اصلاحات</span><small>از ۵</small></div><div class="nps"><b>۱۰</b><span>احتمال معرفی بیست</span><small>از ۱۰، هر سه نفر</small></div></div>
+<div class="sd"><article><div class="q"><span>شما گفتید</span><p>«برای یلدا حتماً برنامه‌ی تخفیفی زودتر برنامه‌ریزی و اجرا بشه.»</p></div><div class="a"><span>ما انجام دادیم</span><p>برنامه‌ی کامل کمپین یلدا از ۲۲ آذر آماده شد، یعنی ۹ روز قبل از شب یلدا: قیمت‌های تخفیف، دیوار انار و پرداخت قسطی با اسنپ‌پی و دیجی‌پی. استوری دعوت از ۲۱ آذر شروع شد و ۱۸۳ نفر کلمه‌ی «یلدا» رو فرستادن.</p></div></article><article><div class="q"><span>شما گفتید</span><p>«بازدهی ملموس؛ هدف ماه بعد فروش.»</p></div><div class="a"><span>ما انجام دادیم</span><p>هر ریل پیشنهادی یک دعوت مشخص به کامنت یا دایرکت داشت و از همین مسیر ۱۱۳ نفر شماره‌ی تماس فرستادن که به‌عنوان لید فروش تحویل شد.</p></div></article><article><div class="q"><span>شما گفتید</span><p>«حضور فالوئرها در مجموعه به‌عنوان مراجع.»</p></div><div class="a"><span>ما انجام دادیم</span><p>پیشنهادهای یلدا طوری طراحی شد که مراجع رو به کلینیک بیاره: جایزه‌های دیوار انار فقط در مراجعه‌ی بعدی قابل استفاده‌ست و پرداخت قسطی مانع هزینه‌ی یک‌جا رو برمی‌داره.</p></div></article><article><div class="q"><span>شما گفتید</span><p>«کیفیت ویدیوها و بازدهی پیج نسبت به زمان.»</p></div><div class="a"><span>ما انجام دادیم</span><p>آذر با ۸۳٬۲۹۴ بازدید بسته شد و میانگین بازدید ریل‌های ما ۲٬۴۴۳ بود. سبک‌های تازه هم اضافه شد: صحنه‌های فتورئال یلدا، ویدیوی هوش مصنوعی دکتر ایرانشاهی و اسکیت‌های داستانی.</p></div></article><article><div class="q"><span>شما گفتید</span><p>«بهترین بخش: پیگیری کامنت‌ها و دایرکت‌ها.»</p></div><div class="a"><span>ما انجام دادیم</span><p>ادامه دادیم و یک قدم جلوتر رفتیم: هر کس در کمپین «یلدا» رو فرستاد لیست تخفیف رو در دایرکت گرفت، و شماره‌هایی که در دایرکت اومد یک‌جا جمع و مرتب شد.</p></div></article></div>
+</div></section>
+
+<section id="voice" class="sec"><div class="in"><p class="tag">انتقادات و پیشنهادات</p><h2>نظر شما درباره‌ی آذر</h2>
+<p class="lead2">نظرسنجی ماه دوم ۱۲ پرسش داره و حدود ۳ دقیقه وقت می‌گیره. هر پاسخ مستقیم روی برنامه‌ی دی اثر می‌ذاره؛ همون‌طور که پاسخ‌های آبان برنامه‌ی آذر رو ساخت.</p>
+<ol class="qs"><li><span>امتیاز ۱ تا ۵</span>ایده‌ها و سناریوهای آذر چقدر با برند و هدف شما هماهنگ بود؟</li><li><span>امتیاز ۱ تا ۵</span>از فرایند ضبط (هماهنگی، راهنمایی جلوی دوربین، زمان‌بندی) چقدر راضی بودید؟</li><li><span>امتیاز ۱ تا ۵</span>کیفیت تدوین، کاورها و استوری‌ها چطور بود؟</li><li><span>امتیاز ۱ تا ۵</span>محتواها چقدر به‌موقع تحویل شد؟</li><li><span>امتیاز ۱ تا ۵</span>پاسخ‌گویی تیم و روند اعمال اصلاحات چطور بود؟</li><li><span>امتیاز ۱ تا ۵</span>کمپین یلدا چقدر به جذب مراجع و فروش کمک کرد؟</li><li><span>پاسخ کوتاه</span>از لیدهای ارسالی، تقریباً چند نفر نوبت گرفتن؟</li><li><span>پاسخ تشریحی</span>بهترین بخش همکاری این ماه چه بود؟</li><li><span>پاسخ تشریحی</span>کجا اذیت شدید یا انتظارتون برآورده نشد؟</li><li><span>پاسخ تشریحی</span>اگر فقط یک چیز را برای دی تغییر دهیم، چه باشد؟</li><li><span>انتخابی</span>هدف اصلی شما در دی چیست؟ (فروش، جذب فالوئر، اعتمادسازی، معرفی خدمت جدید و …)</li><li><span>امتیاز ۰ تا ۱۰</span>چقدر احتمال دارد «بیست» را به دیگران معرفی کنید؟</li></ol>
+<div class="cta2"><a class="btn big" href="https://survey.porsline.ir/s/yUNc3FmM" target="_blank" rel="noopener">شروع نظرسنجی آذر</a></div></div></section>
+
+<section id="pay" class="sec dark"><div class="in"><p class="tag">تسویه</p><h2>اطلاعات پرداخت</h2>
+<div class="pg"><div class="bills"><div><span>صورتحساب آذر ۱۴۰۵</span><b>۱۲٫۵ میلیون تومان</b></div><div><span>هزینه‌ی دی ۱۴۰۵</span><b>۱۵ میلیون تومان</b></div><div class="tot"><span>جمع</span><b>۲۷٫۵ میلیون تومان</b></div></div>
+<div class="card"><p class="cl">شماره‌ی شبا</p><p class="iban" dir="ltr">IR10 0590 1010 1175 2000 1603 20</p><p class="own">به نام <b>مهدی محمودی</b></p>
+<button type="button" id="copyIban" data-v="IR100590101011752000160320">کپی شماره‌ی شبا</button><p class="cpm" id="cpMsg" aria-live="polite"></p></div></div>
+</div></section>
+
+<section id="thanks" class="thx"><div class="in"><img src="bist.png" alt=""><h2>ممنون از همراهی و لطفتون</h2>
+<p>دومین ماه همکاری با مجموعه‌ی نیلی برای ما پر از یادگیری بود. ممنون که با اعتماد، صبوری و نظرهای دقیقتون کنار ما بودید. برای دی با همین انرژی، و با تمرکز بیشتر روی فروش و مراجعه‌ی حضوری، آماده‌ایم.</p>
+<p class="sig">با احترام — آژانس تولید محتوای بیست</p></div></section>
+
 <footer id="foot" class="ft"><div class="in"><img src="bist.png" alt="بیست"><div><b>آژانس تولید محتوای بیست</b><p>گزارش آذر ۱۴۰۵، تهیه‌شده برای مجموعه‌ی نیلی</p></div><img class="nl" src="logo.png" alt="نیلی"></div></footer>
 
 <script>{
@@ -256,6 +340,7 @@ const step=()=>car.querySelector('.rc').offsetWidth+16;
 document.getElementById('next').addEventListener('click',()=>car.scrollBy({left:-step(),behavior:'smooth'}));
 document.getElementById('prev').addEventListener('click',()=>car.scrollBy({left:step(),behavior:'smooth'}));
 car.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){car.scrollBy({left:-step()});e.preventDefault()}if(e.key==='ArrowRight'){car.scrollBy({left:step()});e.preventDefault()}});
+const cb=document.getElementById('copyIban');if(cb)cb.addEventListener('click',async()=>{const m=document.getElementById('cpMsg');try{await navigator.clipboard.writeText(cb.dataset.v);m.textContent='کپی شد'}catch(e){m.textContent='کپی نشد؛ شماره رو از کادر بالا بردارید'}});
 const fa=n=>n.toLocaleString('en-US').replace(/,/g,'٬').replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
  document.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n,t0=performance.now();
