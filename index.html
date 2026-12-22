@@ -112,14 +112,14 @@ p{margin:.3em 0}
 .cn b{display:block;font-size:30px;font-weight:900;line-height:1.3}.cn span{font-size:13.5px;color:var(--mute)}
 @media(max-width:640px){.cp,.cp:nth-child(even){grid-template-columns:1fr}.cp:nth-child(even) img{order:0}.cp img{aspect-ratio:16/10}}
 
-.recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px}
+.recs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;margin-top:20px}
 .rec{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:12px}
 .rec img{aspect-ratio:9/16;object-fit:cover;border-radius:12px;width:96px}
 .rec span{font-size:14px;color:var(--mute)}
 .rec b{display:block;font-size:34px;font-weight:900;color:var(--teal);line-height:1.3}
 .rec small{font-size:13px;color:var(--mute)}.rec p{font-weight:700;margin-top:4px;line-height:1.6}
 
-.sn{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin:10px 0 26px}
+.sn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:16px;margin:10px 0 26px}
 .sn b{display:block;font-size:38px;font-weight:900;line-height:1.3}.sn span{color:var(--mute);font-size:14px}
 .days{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px;align-items:end;height:150px}
 .dc{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
@@ -127,15 +127,15 @@ p{margin:.3em 0}
 .dc span{font-size:11px;color:var(--mute);line-height:1.6}
 @media(max-width:600px){.dc span{font-size:9px}}
 
-.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin-top:20px}
 .dli{background:var(--alt);border-radius:20px;padding:18px}
 .dli span{font-size:13px;font-weight:900;color:var(--wine)}.dli h4{font-size:19px;margin:2px 0 4px}.dli p{color:var(--mute);font-size:15px}
 
-.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;counter-reset:s}
+.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:16px;counter-reset:s}
 .steps li{counter-increment:s;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px 18px 16px}
 .steps li::before{content:counter(s,persian);display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#99d8cc;color:#12302f;font-weight:900;margin-bottom:8px}
 .steps h4{font-size:18px;color:#fff}.steps p{color:#bcd6d2;font-size:15px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:30px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:30px}
 .hours{display:grid;gap:5px}
 .hr{display:grid;grid-template-columns:70px minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:14px}
 .hr i{height:16px;background:#5fb3a5;border-radius:0 5px 5px 0;display:block}.hr.pk i{background:#e48aa3}.hr.pk{font-weight:900}
@@ -197,6 +197,11 @@ p{margin:.3em 0}
 .thx h2{font-size:clamp(34px,4.4vw,54px)}
 .thx p{max-width:680px;margin:6px auto;font-size:17.5px}
 .thx .sig{font-weight:900;margin-top:16px}
+.bar i{max-width:calc(100% - 64px)}
+.bills div{flex-wrap:wrap}
+@media(max-width:380px){.bills b{font-size:20px}.card{padding:18px}}
+.nv a{flex:none}
+@media(max-width:900px){.nv{padding-bottom:2px}.nv a{padding:8px 11px;font-size:14.5px}}
 </style></head><body>
 <header class="hd"><div class="in">
 <a class="brand" href="#top"><img src="logo.png" alt="نیلی"><span><b>مجموعه‌ی نیلی</b>گزارش آذر ۱۴۰۵</span></a>
